@@ -1,0 +1,12 @@
+# Kit, planning notes and build outputs are tooling, not the entry.
+kit/
+kit-new/
+kit.tgz
+kit-new.tgz
+kit.json
+PLAN.md
+out/
+out2/
+*.tar.gz
+muse-usage*.jsonl
+prompt-file*.txt
